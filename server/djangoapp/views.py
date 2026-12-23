@@ -14,6 +14,7 @@ import logging
 import json
 from django.views.decorators.csrf import csrf_exempt
 from django.contrib.auth import logout
+from .models import CarMake, CarModel
 # from .populate import initiate
 
 
